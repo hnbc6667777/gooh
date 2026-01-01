@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "hoogle": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/home/zhang/gooh",
+        "hoogle-mcp"
+      ]
+    }
+  }
+}
